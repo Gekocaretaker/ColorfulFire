@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/template_lantern",
+  "textures": {
+    "lantern": "colorful_fire:block/indigo_lantern"
+  }
+}

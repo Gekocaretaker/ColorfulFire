@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/template_fire_side",
+  "textures": {
+    "fire": "colorful_fire:block/sun_fire_1"
+  }
+}

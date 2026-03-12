@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "colorful_fire",
+  "version": "${version}",
+  "name": "Colorful Fire",
+  "description": "Adds seven new fires to decorate your world or burn your enemies with!",
+  "authors": [
+    {
+      "name": "gekocaretaker"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Breaderederick"
+    }
+  ],
+  "contact": {
+    "homepage": "https://gekocaretaker.github.io/minecraft/",
+    "sources": "https://github.com/Gekocaretaker/ColofulFire"
+  },
+  "license": "GPL-3.0",
+  "icon": "assets/colorful_fire/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "com.gekocaretaker.colorful_fire.client.ColorfulFireDataGenerator"
+    ],
+    "client": [
+      "com.gekocaretaker.colorful_fire.client.ColorfulFireClient"
+    ],
+    "main": [
+      "com.gekocaretaker.colorful_fire.ColorfulFire"
+    ]
+  },
+  "mixins": [
+    "colorful_fire.mixins.json",
+    {
+      "config": "colorful_fire.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "accessWidener": "colorful_fire.classtweaker",
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}",
+    "prometheus": ">=1.2.5",
+    "cobweb": ">=1.4.0"
+  }
+}

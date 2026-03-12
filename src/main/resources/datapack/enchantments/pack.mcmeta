@@ -1,0 +1,10 @@
+{
+  "pack": {
+    "min_format": 94.1,
+    "max_format": 94.1,
+    "description": {
+      "translate": "datapack.colorful_fire.enchantments.description",
+      "fallback": "Adds Fire Aspect and Flame for all the Colorful Fires!"
+    }
+  }
+}

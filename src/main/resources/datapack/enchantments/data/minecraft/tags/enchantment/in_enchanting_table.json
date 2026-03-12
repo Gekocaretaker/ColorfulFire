@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:redstone_fire_aspect",
+    "minecraft:sun_fire_aspect",
+    "minecraft:indigo_fire_aspect",
+    "minecraft:ender_fire_aspect",
+    "minecraft:whimsy_fire_aspect",
+    "minecraft:light_fire_aspect",
+    "minecraft:night_fire_aspect",
+    "minecraft:redstone_flame",
+    "minecraft:sun_flame",
+    "minecraft:indigo_flame",
+    "minecraft:ender_flame",
+    "minecraft:whimsy_flame",
+    "minecraft:light_flame",
+    "minecraft:night_flame"
+  ]
+}

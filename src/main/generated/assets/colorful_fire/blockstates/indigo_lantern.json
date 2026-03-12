@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "colorful_fire:block/indigo_lantern"
+    },
+    "hanging=true": {
+      "model": "colorful_fire:block/indigo_lantern_hanging"
+    }
+  }
+}

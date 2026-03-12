@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:redstone_flame",
+    "minecraft:sun_flame",
+    "minecraft:indigo_flame",
+    "minecraft:ender_flame",
+    "minecraft:whimsy_flame",
+    "minecraft:light_flame",
+    "minecraft:night_flame"
+  ]
+}

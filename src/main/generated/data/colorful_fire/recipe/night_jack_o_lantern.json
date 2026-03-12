@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "A": "minecraft:carved_pumpkin",
+    "B": "colorful_fire:night_torch"
+  },
+  "pattern": [
+    "A",
+    "B"
+  ],
+  "result": {
+    "count": 1,
+    "id": "colorful_fire:night_jack_o_lantern"
+  }
+}

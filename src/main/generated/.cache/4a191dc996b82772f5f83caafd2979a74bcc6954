@@ -1,0 +1,11 @@
+// 1.21.11	-999999999-01-01T00:00:00	Colorful Fire/Tags for minecraft:block
+c37d57202001f48128c739e22aae7e0f59877f9e data/c/tags/block/pumpkins/jack_o_lanterns.json
+9994f212884e8264af96eaba34aa7e89696d8994 data/colorful_fire/tags/block/ender_fire_base_blocks.json
+afc25b30437e0d212759f663ee5fd8af07be1c81 data/colorful_fire/tags/block/indigo_fire_base_blocks.json
+fbb0fe25e25b7fd86df64c2f168425efedf11710 data/colorful_fire/tags/block/light_fire_base_blocks.json
+f9ef47a782cc8ff167eb9aec22b0fc78f96cff8e data/colorful_fire/tags/block/night_fire_base_blocks.json
+82a5ce9d51d09b093be2c4b1934357352e43f3b5 data/colorful_fire/tags/block/redstone_fire_base_blocks.json
+03447906b33a7f1aff8cb24910765119f82a471e data/colorful_fire/tags/block/sun_fire_base_blocks.json
+142370368e43b7d4da321528401df987a6ce35d4 data/colorful_fire/tags/block/whimsy_fire_base_blocks.json
+63076181a093c85ac3d5423faaabc3ccc38d4ab1 data/minecraft/tags/block/mineable/axe.json
+42df7aebafe83b8b1d16dfa8acdda2bd77802481 data/minecraft/tags/block/mineable/pickaxe.json
