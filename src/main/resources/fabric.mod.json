@@ -39,11 +39,10 @@
       "environment": "client"
     }
   ],
-  "accessWidener": "colorful_fire.classtweaker",
   "depends": {
     "fabricloader": ">=${loader_version}",
     "fabric-api": "*",
-    "minecraft": "${minecraft_version}",
+    "minecraft": ">=${minecraft_version}",
     "prometheus": ">=1.2.5",
     "cobweb": ">=1.4.0"
   }

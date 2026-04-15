@@ -1,10 +1,9 @@
 package com.gekocaretaker.colorful_fire;
 
-import com.gekocaretaker.colorful_fire.block.ModBlocks;
 import com.gekocaretaker.colorful_fire.item.ModItems;
 import it.crystalnest.prometheus.api.Fire;
 import it.crystalnest.prometheus.api.FireManager;
-import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
+import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
@@ -26,21 +25,21 @@ public class ModItemGroup {
             add(ColorfulFire.NIGHT_FIRE);
         }};
 
-        ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.FUNCTIONAL_BLOCKS).register(i -> {
+        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.FUNCTIONAL_BLOCKS).register(i -> {
             fires.remove(ColorfulFire.REDSTONE_FIRE);
-            i.addAfter(Items.COPPER_TORCH, addItem(fires, Fire.Component.TORCH_ITEM));
-            fires.add(0, ColorfulFire.REDSTONE_FIRE);
-            i.addAfter(Items.COPPER_LANTERN.waxedOxidized(), addItem(fires, Fire.Component.LANTERN_ITEM));
-            i.addAfter(Items.SOUL_CAMPFIRE, addItem(fires, Fire.Component.CAMPFIRE_ITEM));
+            i.insertAfter(Items.COPPER_TORCH, addItem(fires, Fire.Component.TORCH_ITEM));
+            fires.addFirst(ColorfulFire.REDSTONE_FIRE);
+            i.insertAfter(Items.COPPER_LANTERN.waxedOxidized(), addItem(fires, Fire.Component.LANTERN_ITEM));
+            i.insertAfter(Items.SOUL_CAMPFIRE, addItem(fires, Fire.Component.CAMPFIRE_ITEM));
         });
-        ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.TOOLS_AND_UTILITIES).register(i -> {
-            i.addAfter(Items.FIRE_CHARGE, addItem(fires, Fire.Component.FIRE_CHARGE_ITEM));
+        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.TOOLS_AND_UTILITIES).register(i -> {
+            i.insertAfter(Items.FIRE_CHARGE, addItem(fires, Fire.Component.FIRE_CHARGE_ITEM));
         });
-        ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.INGREDIENTS).register(i -> {
-            i.addAfter(Items.FIRE_CHARGE,addItem(fires, Fire.Component.FIRE_CHARGE_ITEM));
+        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.INGREDIENTS).register(i -> {
+            i.insertAfter(Items.FIRE_CHARGE,addItem(fires, Fire.Component.FIRE_CHARGE_ITEM));
         });
-        ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.NATURAL_BLOCKS).register(i -> {
-            i.addAfter(Items.JACK_O_LANTERN, ModItems.REDSTONE_JACK_O_LANTERN,
+        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.NATURAL_BLOCKS).register(i -> {
+            i.insertAfter(Items.JACK_O_LANTERN, ModItems.REDSTONE_JACK_O_LANTERN,
                     ModItems.SUN_JACK_O_LANTERN, ModItems.INDIGO_JACK_O_LANTERN, ModItems.ENDER_JACK_O_LANTERN,
                     ModItems.WHIMSY_JACK_O_LANTERN, ModItems.LIGHT_JACK_O_LANTERN, ModItems.NIGHT_JACK_O_LANTERN);
         });
